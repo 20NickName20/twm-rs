@@ -3,5 +3,5 @@ CLI to print text from stdin in cool looking borders designed to look like The W
 
 <details>
     <summary>Example usage</summary>
-    ![Example usage screenshot](images/screenshot.png)
+    <img src="images/screenshot.png" alt="Example usage screenshot">
 </details>
