@@ -129,7 +129,11 @@ fn draw(x: u16, y: u16, width: u16, height: u16, top_height: u16, color_code: u8
             Print("\n")
         )?;
     }
-    queue!(stdout, MoveDown(height - vertical_pad + 2), SetAttribute(crossterm::style::Attribute::Reset))?;
+    queue!(
+        stdout,
+        MoveDown(lines_to_move_up.saturating_sub(text_count)),
+        SetAttribute(crossterm::style::Attribute::Reset)
+    )?;
 
     stdout.flush()
 }
