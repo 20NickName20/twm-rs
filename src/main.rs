@@ -1,4 +1,4 @@
-use std::{env, u16};
+use std::env;
 use std::io::{self, Read, Write, stderr, stdin, stdout};
 use std::str::FromStr;
 use crossterm::cursor::{MoveDown, MoveToColumn, MoveUp};
@@ -221,7 +221,7 @@ fn main() -> io::Result<()> {
     let height = match height {
         Argument::Some(h) => h,
         Argument::Auto => text_lines.len() as u16,
-        Argument::None => panic!("No width specified")
+        Argument::None => panic!("No height specified")
     };
 
     draw(
